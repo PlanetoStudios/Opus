@@ -1,0 +1,25 @@
+OPUS GÊNESE
+
+COMO PUBLICAR
+1. Extraia o zip.
+2. Envie todos os arquivos e pastas, sem mudar os nomes, para uma hospedagem
+   com HTTPS (GitHub Pages, Netlify, Cloudflare Pages...).
+   O index.html precisa ficar na mesma pasta que manifest.json e sw.js.
+3. Abra o endereço no celular.
+
+COMO INSTALAR
+Android (Chrome): menu de três pontos > Instalar app / Adicionar à tela inicial.
+iPhone (Safari): Compartilhar > Adicionar à Tela de Início.
+
+TESTAR NO COMPUTADOR
+Dentro da pasta, rode:  python3 -m http.server 8000
+Depois abra:            http://localhost:8000
+
+Abrir o index.html direto do arquivo também roda o jogo, mas sem instalar
+e sem o service worker: os navegadores só liberam isso em HTTPS ou localhost.
+
+ATUALIZAR O JOGO
+Ao mudar qualquer arquivo, aumente o número em VERSAO no sw.js.
+
+FONTES
+Lilita One e Nunito, licença SIL Open Font License 1.1.
